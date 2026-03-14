@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../Programming/exys/.git"
+		},
+		{
+			"path": "../../../../../Programming/exys/.venv"
+		},
+		{
+			"path": "../../../../../Programming/exys/.vscode"
+		},
+		{
+			"path": "../../../../../Programming/exys/logs"
+		},
+		{
+			"path": "../../../../../Programming/exys/src"
+		}
+	]
+}
