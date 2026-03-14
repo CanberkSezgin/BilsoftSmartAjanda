@@ -1,10 +1,10 @@
-# BilsoftSmartAjanda 🚀
+# BilsoftSmartAjanda 
 
 **BilsoftSmartAjanda** is a high-performance productivity ecosystem engineered with **Flutter & Dart**. It integrates advanced features such as an LLM-powered assistant, a synchronized calendar engine, a Pomodoro focus module with real-time audio processing, and a sophisticated gamification engine to optimize professional workflows.
 
 ---
 
-## 🛠 Technical Architecture
+##  Technical Architecture
 
 The application is built on a robust, service-oriented architecture designed for scalability and maintainability.
 
@@ -30,7 +30,7 @@ The application is built on a robust, service-oriented architecture designed for
 
 ---
 
-## 🏗 Key Implementation Details
+##  Key Implementation Details
 
 - **Design Pattern:** Heavily utilizes the **Singleton Pattern** for service layers (e.g., `ApiService`) and **Repository Pattern** for data handling.
 - **Theming:** Full **Material 3** compliance with high-fidelity Dark and Light mode support.
@@ -39,7 +39,7 @@ The application is built on a robust, service-oriented architecture designed for
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 ```yaml
   syncfusion_flutter_calendar: ^20.x.x
@@ -53,7 +53,7 @@ The application is built on a robust, service-oriented architecture designed for
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. **Clone the repository:**
    ```bash
@@ -70,4 +70,4 @@ The application is built on a robust, service-oriented architecture designed for
 
 ---
 
-Generated with ❤️ by Antigravity AI.
+
